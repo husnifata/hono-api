@@ -1,0 +1,24 @@
+GET http://localhost:3000/books
+
+
+
+### POST
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "The Pragmatic Programmer",
+  "author": "Andy Hunt"
+}
+
+###
+PUT http://localhost:3000/books/2
+Content-Type: application/json
+
+{
+  "title": "Learning Hono v2",
+  "author": "The Lord of World and Heaven"
+}
+
+###
+DELETE http://localhost:3000/books/1
